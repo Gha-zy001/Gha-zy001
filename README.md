@@ -27,26 +27,12 @@ Currently a backend developer at SubCode, and open to backend roles, remote or i
 **Integrations:** Paymob and Moyasar payments, Socket.IO, Cloudinary, Google Gemini, Nafath (Elm Rabet)
 **Earlier PHP work:** WordPress plugins
 
-### Selected projects
-
-| Project | What it does |
-| --- | --- |
-| [Epic Explore API](https://github.com/Gha-zy001/Epic-Explore-Api) | Laravel 12 API for a travel exploration platform. Gamification (XP, levels, quests, rewards), content modules, Filament v3 admin with CSV import, Sanctum roles, AI recommendations with Google Gemini, Scribe API docs, CI running Pint, PHPUnit and PHPStan |
-| [laravel-nafath](https://github.com/Gha-zy001/laravel-nafath-dev) | Laravel package for Nafath login through Elm's Rabet OIDC flow. Creates the Elm session, verifies the identity token, handles the initiate, verify and callback routes, and passes the verified identity to a handler the app provides |
-| [RideEasy API](https://github.com/Gha-zy001/rideeasy-api-laravel) | Driver API for a ride-hailing service. Multi-guard auth, email verification, OTP password reset, token expiry middleware, rate limiting |
-| [Realtime chat API](https://github.com/Gha-zy001/Realtime-chat-app) | Laravel 10 chat backend with Sanctum auth and Pusher broadcasting: user list, send message, conversation history |
-| [Laravel blog platform](https://github.com/Gha-zy001/laravel-blog) | Laravel 10 blog with Passport and Sanctum auth, Spatie roles, comments, polymorphic reactions, follow system, notifications, Filament admin, and multi-language support |
-| [E-commerce API](https://github.com/Gha-zy001/e-commerce-api) | Versioned v1 REST API: register, login, logout, OTP password reset with throttling, Sanctum auth, activity log, Pest tests |
-
 ### Packages
 
 - **[devgh/api-error-handler](https://packagist.org/packages/devgh/api-error-handler)**: Laravel package on Packagist for centralized API exception handling and consistent JSON responses. Supports Laravel 9 through 13.
-- **[subcode/laravel-nafath](https://github.com/Gha-zy001/laravel-nafath-dev)**: Nafath single sign-on for Laravel, described above.
 
 ### Contact
 
 - Email: ahmedghaz00y@gmail.com
 - LinkedIn: [ahmedghaz00y](https://www.linkedin.com/in/ahmedghaz00y)
 - GitHub: [@Gha-zy001](https://github.com/Gha-zy001)
-
-<p align="center"><i>"Make it work, make it right, make it fast."</i></p>
